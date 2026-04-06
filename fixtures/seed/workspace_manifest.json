@@ -1,0 +1,16 @@
+{
+  "manifest_id": "seed-workspace-v1",
+  "root_path": "/workspace",
+  "read_only_paths": [
+    "/fixtures",
+    "/benchmarks"
+  ],
+  "writable_paths": [
+    "/workspace"
+  ],
+  "bootstrap_source_dir": "workspace",
+  "bootstrap_files": [
+    "README.md",
+    "go.mod"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "bundle_id": "reference-tools-v1",
+  "tools": [
+    {
+      "name": "editor",
+      "description": "View workspace files or directories, then create or overwrite files with explicit whole-file edits.",
+      "read_only": false
+    },
+    {
+      "name": "bash",
+      "description": "Run bounded shell commands inside the sandboxed candidate workspace mounted at /workspace.",
+      "read_only": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "policy_version": "seed-v1",
+  "mutation_tier_allowlist": [
+    "tier0_prompts",
+    "tier1_workflow"
+  ],
+  "frozen_surfaces": [
+    "archive_law",
+    "sandbox_policy",
+    "provider_credentials"
+  ],
+  "sandbox_profile": "seed-default"
+}
